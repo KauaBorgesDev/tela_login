@@ -1,0 +1,139 @@
+<<<<<<< HEAD
+:root {
+    --cor-fundo: #0a778a9c;
+    --cor-fundo-2: #bae3f3;
+    --cor-forms: #fdfdfd;
+    --cor-texto: #0529a0cb;
+    --cor-erro: #6d0808;
+    --cor-sucesso: #0a7a0a;
+
+}
+
+* {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif  ;
+}
+body {  
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    align-items: flex-start;
+     color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+
+=======
+:root{
+    --cor-fundo:#94aac7;
+    --cor-fundo-2:#688cbb;
+    --cor-forms:#1594dd;
+    --cor-texto:rgba(27, 48, 51, 0.555);
+    --cor-erro: #b81313;
+    --cor-sucesso: #13b821;
+
+}
+
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    gap: 5%;
+    
+>>>>>>> 0a12df59ec6eccc79e9c6cdac5a85ab923f4d5ad
+}
+
+main {
+
+    padding: 3%;
+    gap: 1%;
+    border-radius: 10%;
+<<<<<<< HEAD
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+    background-color: var(--cor-fundo-2);
+}
+#form-login
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-end;
+}
+#form-login input {
+    border-radius: 4%;
+    padding: 5px;
+    border:solid var (--cor-texto);
+}
+
+#form-login button{
+    border:solid var (--cor-texto);
+}
+ #form-login button:hover{
+    background-color: var(--cor-texto); 
+ }
+  .toggle{
+    text-align: center;
+    margin-top: 10px;
+    cursor:pointer;
+    color:var(--cor-texto);
+  }
+  .erro{
+    color: var(--cor-erro);
+    text-align: center;
+    font-size: 12px;
+  }
+    .sucesso{
+        color: var(--cor-sucesso);
+        text-align: center;
+        font-size: 12px;
+    }
+=======
+    box-shadow: 10px 10px 15px rgba(35, 37, 110, 0.3);
+    background-color: var(--cor-fundo-2);
+}
+
+#form-login{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: end;
+}
+
+#form-login input{
+    border-radius: 2%;
+    padding: 5px;
+    border: solid var(--cor-texto);
+}
+
+#form-login button{
+    border: solid var(--cor-texto);
+
+}
+
+#form-login button:hover{
+    background-color:rgb(33, 117, 196)
+}
+
+.toggle{
+    text-align: center;
+    margin-top: 10px;
+    cursor: pointer;
+    color: var(--cor-texto);
+}
+
+.erro{
+    color: var(--cor-erro);
+    font-size: 12px;
+    text-align: center;
+}
+
+.sucesso{
+    color: var(--cor-sucesso);
+    font-size: 12px;
+    text-align: center;
+}
+>>>>>>> 0a12df59ec6eccc79e9c6cdac5a85ab923f4d5ad
